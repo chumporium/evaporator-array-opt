@@ -7,7 +7,7 @@ Reduced-order model and multi-objective optimization of 3D solar evaporator arra
 Python ≥ 3.10.
 
 ```bash
-git clone <repository-url> evaporator-array-opt
+git clone https://github.com/chumporium/evaporator-array-opt.git
 cd evaporator-array-opt
 pip install -r requirements.txt
 ```
